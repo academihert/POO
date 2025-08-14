@@ -29,7 +29,7 @@ if(!Enum.IsDefined(typeof(AnimalSize), (AnimalSize)leerTamano))
     throw new ArgumentException("Usted ingreso una opcion incorrecta, la aplicacion se detendra");
 }
 
-Console.WriteLine("Cuantas libras de comida le da al dia?");
+Console.WriteLine("Cuantas libras de comida le da al dia o al mes?");
 var leerLibras = Console.ReadLine();
 
 Animal dog = new()
